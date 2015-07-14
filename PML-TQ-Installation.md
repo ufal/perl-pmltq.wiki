@@ -49,7 +49,7 @@ cpan IO::Zlib
 Install using installation script
 ```
 wget http://ufal.mff.cuni.cz/~pajas/tred/install_tred.bash
-bash install_tred.bash --tred-dir /opt/tred --system /usr/bin/start_tred
+bash install_tred.bash --tred-dir /opt/tred
 
 rm install_tred.bash
 ```
